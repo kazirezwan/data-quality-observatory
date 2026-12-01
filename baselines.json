@@ -1,0 +1,86 @@
+{
+ "hist:air_quality:pm2_5": [
+  0.03571428571428571,
+  0.03571428571428571,
+  0.14285714285714285,
+  0.35714285714285715,
+  0.25,
+  0.16071428571428573,
+  0.0,
+  0.017857142857142856
+ ],
+ "hist:earthquakes:mag": [
+  0.0,
+  0.0,
+  0.0,
+  0.2613168724279835,
+  0.13991769547325103,
+  0.15843621399176955,
+  0.21810699588477367,
+  0.12139917695473251,
+  0.09259259259259259,
+  0.00823045267489712
+ ],
+ "schema:air_quality": {
+  "columns": {
+   "carbon_monoxide": "DOUBLE",
+   "city": "VARCHAR",
+   "ingested_at": "TIMESTAMP",
+   "nitrogen_dioxide": "DOUBLE",
+   "ozone": "DOUBLE",
+   "pm10": "DOUBLE",
+   "pm2_5": "DOUBLE",
+   "sulphur_dioxide": "DOUBLE",
+   "ts": "TIMESTAMP",
+   "us_aqi": "DOUBLE"
+  },
+  "hash": "195c39077812aad8"
+ },
+ "schema:earthquakes": {
+  "columns": {
+   "change_kind": "VARCHAR",
+   "depth_km": "DOUBLE",
+   "event_id": "VARCHAR",
+   "event_time": "TIMESTAMP",
+   "event_type": "VARCHAR",
+   "is_current": "BOOLEAN",
+   "lat": "DOUBLE",
+   "loaded_at": "TIMESTAMP",
+   "lon": "DOUBLE",
+   "mag": "DOUBLE",
+   "mag_type": "VARCHAR",
+   "net": "VARCHAR",
+   "place": "VARCHAR",
+   "row_hash": "VARCHAR",
+   "sig": "BIGINT",
+   "status": "VARCHAR",
+   "tsunami": "BIGINT",
+   "updated_at": "TIMESTAMP",
+   "valid_from": "TIMESTAMP",
+   "valid_to": "TIMESTAMP",
+   "version": "INTEGER"
+  },
+  "hash": "d5e5bfdcb9dd236a"
+ },
+ "schema:fx": {
+  "columns": {
+   "currency": "str",
+   "date": "datetime64[us]",
+   "is_filled": "bool",
+   "rate_per_eur": "float64",
+   "source": "str"
+  },
+  "hash": "14eda1d696b63d59"
+ },
+ "schema:wikipedia": {
+  "columns": {
+   "article": "VARCHAR",
+   "article_rank": "BIGINT",
+   "day": "DATE",
+   "project": "VARCHAR",
+   "threshold_views": "BIGINT",
+   "views": "BIGINT"
+  },
+  "hash": "694a56d55cd79053"
+ }
+}
