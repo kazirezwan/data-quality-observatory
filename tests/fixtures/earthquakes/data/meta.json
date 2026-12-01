@@ -1,0 +1,130 @@
+{
+ "dataset": "usgs_earthquake_events_scd2",
+ "generated_at": "2026-12-01T20:40:45+00:00",
+ "source": "USGS Earthquake Hazards Program GeoJSON summary feeds (public domain)",
+ "grain": "one row per event version (SCD Type 2: valid_from / valid_to / is_current)",
+ "overall": {
+  "history_rows": 259,
+  "events": 245,
+  "current_rows": 245,
+  "first_event": "2026-11-18 11:06:40",
+  "last_event": "2026-11-29 18:13:20",
+  "last_load": "2026-12-01 20:40:45.222597"
+ },
+ "row_counts": {
+  "revisions": 8,
+  "changes": 4,
+  "daily": 12,
+  "largest": 20,
+  "recent": 103,
+  "latest_changes": 14
+ },
+ "schema": [
+  {
+   "name": "event_id",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "mag",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "mag_type",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "place",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "lat",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "lon",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "depth_km",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "status",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "event_type",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "sig",
+   "type": "BIGINT"
+  },
+  {
+   "name": "tsunami",
+   "type": "BIGINT"
+  },
+  {
+   "name": "net",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "event_time",
+   "type": "TIMESTAMP"
+  },
+  {
+   "name": "updated_at",
+   "type": "TIMESTAMP"
+  },
+  {
+   "name": "row_hash",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "valid_from",
+   "type": "TIMESTAMP"
+  },
+  {
+   "name": "valid_to",
+   "type": "TIMESTAMP"
+  },
+  {
+   "name": "is_current",
+   "type": "BOOLEAN"
+  },
+  {
+   "name": "version",
+   "type": "INTEGER"
+  },
+  {
+   "name": "change_kind",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "loaded_at",
+   "type": "TIMESTAMP"
+  }
+ ],
+ "last_run": {
+  "window": "fixtures",
+  "runs": [
+   {
+    "features": 240,
+    "new_events": 240,
+    "new_versions": 0,
+    "stale_snapshots_ignored": 0,
+    "history_rows": 240,
+    "events": 240
+   },
+   {
+    "features": 45,
+    "new_events": 5,
+    "new_versions": 14,
+    "stale_snapshots_ignored": 3,
+    "history_rows": 259,
+    "events": 245
+   }
+  ],
+  "run_at": "2026-12-01T20:40:45"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "dataset": "bangladesh_air_quality_hourly",
+ "generated_at": "2026-12-01T20:37:45+00:00",
+ "source": "Open-Meteo Air Quality API (CAMS global model), https://open-meteo.com/",
+ "grain": "one row per city per hour (Asia/Dhaka local time)",
+ "who_24h_guideline_ugm3": {
+  "pm2_5": 15.0,
+  "pm10": 45.0
+ },
+ "overall": {
+  "rows": 1921,
+  "first_hour": "2026-11-22 00:00:00",
+  "last_hour": "2026-12-02 00:00:00",
+  "cities": 8,
+  "days": 11
+ },
+ "row_counts": {
+  "daily": 87,
+  "latest": 8,
+  "ranking": 8,
+  "diurnal": 24,
+  "exceedance": 8
+ },
+ "schema": [
+  {
+   "name": "city",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "ts",
+   "type": "TIMESTAMP"
+  },
+  {
+   "name": "pm2_5",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "pm10",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "nitrogen_dioxide",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "sulphur_dioxide",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "ozone",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "carbon_monoxide",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "us_aqi",
+   "type": "DOUBLE"
+  },
+  {
+   "name": "ingested_at",
+   "type": "TIMESTAMP"
+  }
+ ],
+ "last_run": {
+  "inserted": 0,
+  "updated": 0,
+  "unchanged": 1921,
+  "partitions": 0,
+  "fetched_rows": 1921,
+  "past_days": 3,
+  "backfill": false,
+  "run_at": "2026-12-01T18:30:00+00:00"
+ }
+}

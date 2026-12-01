@@ -1,0 +1,52 @@
+{
+ "dataset": "fx_rates_static_api",
+ "generated_at": "2026-12-01T20:47:18+00:00",
+ "source": "ECB euro foreign exchange reference rates; ExchangeRate-API open endpoint for currencies the ECB does not publish",
+ "grain": "one row per calendar day and currency (rate per 1 EUR; weekends/holidays filled and flagged)",
+ "overall": {
+  "ecb_last_date": "2026-11-30",
+  "ecb_observations": 453,
+  "ecb_currencies": 31,
+  "fact_rows": 673,
+  "filled_rows": 210,
+  "secondary_snapshot_days": 1
+ },
+ "row_counts": {
+  "fact_rate": 673,
+  "currencies": 41,
+  "latest": 40,
+  "reconciliation": 5
+ },
+ "schema": [
+  {
+   "name": "date",
+   "type": "datetime64[us]"
+  },
+  {
+   "name": "currency",
+   "type": "str"
+  },
+  {
+   "name": "rate_per_eur",
+   "type": "float64"
+  },
+  {
+   "name": "is_filled",
+   "type": "bool"
+  },
+  {
+   "name": "source",
+   "type": "str"
+  }
+ ],
+ "last_run": {
+  "new_secondary_snapshot": false,
+  "run_at": "2026-12-01T20:47:18+00:00",
+  "ecb_last_date": "2026-11-30",
+  "ecb_observations": 453,
+  "ecb_currencies": 31,
+  "fact_rows": 673,
+  "filled_rows": 210,
+  "secondary_snapshot_days": 1
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "dataset": "wikipedia_top_articles_daily",
+ "generated_at": "2026-12-01T20:43:57+00:00",
+ "source": "Wikimedia Pageviews API (top endpoint, all-access)",
+ "grain": "one row per project, day and article in that day's top list (non-article pages removed)",
+ "projects": [
+  "bn.wikipedia",
+  "en.wikipedia"
+ ],
+ "overall": {
+  "rows": 7888,
+  "days": 16,
+  "first_day": "2026-11-15",
+  "last_day": "2026-11-30",
+  "projects": 2
+ },
+ "row_counts": {
+  "top": 50,
+  "trending": 4,
+  "newcomers": 3,
+  "persistent": 30,
+  "volume": 32
+ },
+ "schema": [
+  {
+   "name": "project",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "day",
+   "type": "DATE"
+  },
+  {
+   "name": "article",
+   "type": "VARCHAR"
+  },
+  {
+   "name": "views",
+   "type": "BIGINT"
+  },
+  {
+   "name": "article_rank",
+   "type": "BIGINT"
+  },
+  {
+   "name": "threshold_views",
+   "type": "BIGINT"
+  }
+ ],
+ "last_run": {
+  "loaded": 0,
+  "unchanged": 4,
+  "not_yet_available": 0,
+  "skipped_existing": 2,
+  "run_at": "2026-12-01T20:43:57+00:00",
+  "today": "2026-12-01"
+ }
+}
